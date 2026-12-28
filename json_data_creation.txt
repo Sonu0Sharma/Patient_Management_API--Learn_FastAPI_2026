@@ -1,0 +1,40 @@
+1. By assigning a dictionary as the value of another dictionary's key.
+
+
+/====================================
+data = {}  # Outer dictionary
+
+patient_info = {  # Inner dictionary
+    "name": "Ananya",
+    "age": 28
+}
+
+data["P001"] = patient_info
+/====================================
+
+
+Now data becomes:
+/====================================
+{
+    "P001": {
+        "name": "Ananya",
+        "age": 28
+    }
+}
+/====================================
+
+
+
+
+2.  When you run:
+
+/====================================
+json.dump(data, f)
+/====================================
+
+Python's JSON library converts this nested Python dictionary into nested JSON objects.
+
+The important distinction:
+- Python dictionaries create the nested structure.
+- json.dump() preserves that structure in JSON format.
+- JSON doesn't automatically decide which fields should be nested. You define that structure in your Python data.

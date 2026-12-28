@@ -1,0 +1,14 @@
+[project]
+name = "sprint-2"
+version = "0.1.0"
+description = "Patient Management System REST API built with FastAPI and Pydantic"
+readme = "README.md"
+authors = [
+    { name = "Sonu Sharma", email = "sonusharma15772@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.3",
+    "pydantic>=2.14.4",
+    "uvicorn>=0.58.0",
+]
