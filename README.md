@@ -27,7 +27,7 @@ A hands-on CRUD REST API where I practiced FastAPI routing, Pydantic v2 validati
     </tr>
     <tr>
       <td>Blog (REST APIs)</td>
-      <td>link</td>
+      <td><a href="https://medium.com/@sonusharmaofficial01mail/rest-apis-explained-core-principles-http-methods-status-codes-and-design-best-practices-api-9ef352dc369e">https://medium.com/@sonusharmaofficial01mail/rest-apis-explained-core-principles-http-methods-status-codes-and-design-best-practices-api-9ef352dc369e</a></td>
     </tr>
     <tr>
       <td>Blog (FastAPI Fundamentals)</td>
