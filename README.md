@@ -31,7 +31,7 @@ A hands-on CRUD REST API where I practiced FastAPI routing, Pydantic v2 validati
     </tr>
     <tr>
       <td>Blog (FastAPI Fundamentals)</td>
-      <td>link</td>
+      <td><a href="https://medium.com/@sonusharmaofficial01mail/fastapi-fundamentals-routing-parameters-validation-responses-and-error-handling-part-2-1afdd3c71409">https://medium.com/@sonusharmaofficial01mail/fastapi-fundamentals-routing-parameters-validation-responses-and-error-handling-part-2-1afdd3c71409</a></td>
     </tr>
     <tr>
       <td>Blog (Patient Management API)</td>
