@@ -35,10 +35,14 @@ A hands-on CRUD REST API where I practiced FastAPI routing, Pydantic v2 validati
     </tr>
     <tr>
       <td>Blog (Patient Management API)</td>
-      <td>link</td>
+      <td><a href="https://medium.com/@sonusharmaofficial01mail/patient-management-api-building-with-fastapi-and-pydantic-project-walkthrough-1719684fb186">https://medium.com/@sonusharmaofficial01mail/patient-management-api-building-with-fastapi-and-pydantic-project-walkthrough-1719684fb186</a></td>
     </tr>
   </tbody>
 </table>
+
+<p align="center">
+  <img src="./assets/swagger-ui-docs.png" alt="Swagger UI (/docs) showing all eight Patient Management API endpoints" width="90%" />
+</p>
 
 > **Context:** This repository documents my hands-on exploration of FastAPI fundamentals with Pydantic v2. The focus is on building working familiarity with REST API patterns through practice — the code here reflects a learning exercise, not a finished production service.
 
@@ -54,6 +58,8 @@ A hands-on CRUD REST API where I practiced FastAPI routing, Pydantic v2 validati
 - **Deletion & Error Handling**: Removing records on `DELETE /delete/{patient_id}` and using `HTTPException` (`400`, `404`) for invalid requests and missing records.
 - **JSON Persistence**: Reading and saving nested patient dictionaries in `patients.json` via `load_data()` and `save_data()` with readable indentation (`indent=2`).
 
+![Seven-step partial update flow showing exclude_unset=True and Patient re-validation](./assets/patient-api-update-flow.png)
+
 ### Endpoints
 
 - `GET /` — API status and greeting
@@ -65,12 +71,15 @@ A hands-on CRUD REST API where I practiced FastAPI routing, Pydantic v2 validati
 - `PUT /edit/{patient_id}` — Partially update a patient and recompute derived fields (`200` / `404`)
 - `DELETE /delete/{patient_id}` — Remove a patient and return the deleted record (`200` / `404`)
 
+![ReDoc interactive API reference showing all eight endpoints](./assets/redoc-docs.png)
+
 ---
 
 ## Repository Structure
 
 ```text
 .
+├── assets/                  # Swagger UI, ReDoc, and update-flow visuals
 ├── main.py                  # FastAPI app, JSON helpers, and CRUD endpoints
 ├── models.py                # Pydantic Patient and PatientUpdate models
 ├── patients.json            # Local JSON storage (6 sample records, P001–P006)
